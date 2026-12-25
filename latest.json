@@ -1,18 +1,16 @@
 {
-  "version_name": "1.3.4",
-  "version_code": 9,
+  "version_name": "1.3.5",
+  "version_code": 10,
   "apk_urls": [
-    "https://github.com/LanceJohnson45/tanjian-app/releases/download/v1.3.4+9/tanjian-1.3.4.apk"
+    "https://github.com/LanceJohnson45/tanjian-app/releases/download/v1.3.5+10/tanjian-1.3.5.apk"
   ],
-  "sha256": "242bb70891498564407fb2173ebb508ed9a26abfa630716c205ba5b37383dced",
+  "sha256": "7779de09d0474aefc4d5a2e98dacf8c4932c16159b600d5a0c62b8b541cb306d",
   "changelog": [
-    "休息结束直接三段震动，补齐震动权限，支持切到其他App时提醒",
-    "修复通知休息倒计时扣到负数，锁屏时使用准时闹钟",
-    "修复动作搜索被旧结果覆盖，兼容焚诀和焚决写法",
-    "补齐焚诀13份课程模板，保留原41份模板和全部已有动作",
-    "修复目录重建遗漏旧课程的问题"
+    "开启训练时检查电池优化白名单，未加入时主动弹窗并辅助跳转设置页",
+    "修复同一休息截止时间重复取消并重排系统闹钟的问题",
+    "避免 ColorOS 等系统冻结后台倒计时导致切回 App 才通知和震动"
   ],
-  "published_at": "2026-12-02",
+  "published_at": "2026-12-25",
   "notes_url": "https://tjver.4bug.eu.org/changelog.html",
   "config_url": null
 }
