@@ -1,14 +1,17 @@
 {
-  "version_name": "1.3.5",
-  "version_code": 10,
+  "version_name": "1.4.0",
+  "version_code": 11,
   "apk_urls": [
-    "https://github.com/LanceJohnson45/tanjian-app/releases/download/v1.3.5+10/tanjian-1.3.5.apk"
+    "https://github.com/LanceJohnson45/tanjian-app/releases/download/v1.4.0+11/tanjian-1.4.0.apk"
   ],
-  "sha256": "7779de09d0474aefc4d5a2e98dacf8c4932c16159b600d5a0c62b8b541cb306d",
+  "sha256": "49eba609aec9a6f722e66f3e04bab1b70718d3be619b34d8d9a0deae0f5bf2ed",
   "changelog": [
-    "开启训练时检查电池优化白名单，未加入时主动弹窗并辅助跳转设置页",
-    "修复同一休息截止时间重复取消并重排系统闹钟的问题",
-    "避免 ColorOS 等系统冻结后台倒计时导致切回 App 才通知和震动"
+    "全新「黑曜电光 OBSIDIAN VOLT」深色运动仪表 UI 与悬浮毛玻璃底栏",
+    "全面重构交互：首页快捷行动坞与处方速览抽屉、计划处方蓝图工作台、训练横向滑轨与单手记组台、历史战报光谱与渐进披露胶囊舱",
+    "修复动作详情「历史表现」点开无数据问题，支持峰值重量/单日容量/单组次数/最长秒数四维自适应趋势图",
+    "训练中已录组支持点击编辑（重量/次数/秒数/组型/RPE）或删除；训练历史支持左滑/长按/详情页删除整场记录",
+    "修复 ColorOS 后台 5s 冻结与静音挡位无铃声问题：休息期间静音保活音轨，到点走闹钟音量输出清脆三音阶提示音与三段强震动",
+    "全新黑曜电光后台权限引导抽屉，替代系统原生弹窗"
   ],
   "published_at": "2026-12-25",
   "notes_url": "https://tjver.4bug.eu.org/changelog.html",
